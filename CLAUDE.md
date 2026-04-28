@@ -2,6 +2,20 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## GitHub Repository
+
+Repositório: https://github.com/AroldoMascarenhas/stock_dashboard
+
+**Auto-sync:** Um hook `Stop` do Claude Code está configurado em `.claude/settings.json` para automaticamente fazer `git add`, `commit` e `push` ao GitHub ao final de cada sessão do Claude Code — sem necessidade de ação manual.
+
+Para sincronizar manualmente:
+```bash
+cd c:/ProjectClaudeCode/stock_dashboard
+git add .
+git commit -m "mensagem"
+git push
+```
+
 ## Commands
 
 ```bash

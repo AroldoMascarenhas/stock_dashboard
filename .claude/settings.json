@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd c:/ProjectClaudeCode/stock_dashboard && git status --porcelain | grep -q . && git add . && git commit -m \"Auto-update: $(date '+%Y-%m-%d %H:%M:%S')\" && git push 2>/dev/null || true",
+            "timeout": 30,
+            "statusMessage": "Sincronizando com GitHub..."
+          }
+        ]
+      }
+    ]
+  }
+}
